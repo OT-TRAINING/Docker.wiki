@@ -15,12 +15,8 @@ When you work with containers, there are different states that you will come acr
 4. Stopped: The process inside the container have been stopped 
 5. Deleted: The container is in a dead state
 
-## Let's Begin
 
-We have a loaded microservice applications for doing different kinds of POC. This is a sample Employee System which is designed to understand the microservices nature and behaviour using Docker.
 
-## Purpose
-The purpose of creating this application is to provide an individual, a holistic idea of microservice architecture, it's working, and its setup using Docker.
 
 
 
