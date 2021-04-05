@@ -3,11 +3,11 @@
   <h1>OT-Microservices</h1>
 </div>
 
-A loaded microservice applications for doing different kinds of POC. This is a sample Employee System which is designed to understand the microservices nature and behaviour.
+A loaded microservice applications for doing different kinds of POC. This is a sample Employee System which is designed to understand the microservices nature and behaviour using Docker.
 
 ## Purpose
 
-The purpose of creating this application is to provide an individual, a holistic idea of microservice architecture, it's working, and its setup.
+The purpose of creating this application is to provide an individual, a holistic idea of microservice architecture, it's working, and its setup using Docker.
 
 ## Applications
 
