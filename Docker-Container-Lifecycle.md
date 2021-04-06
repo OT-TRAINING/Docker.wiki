@@ -30,7 +30,7 @@ $ docker pull opstree/empms-frontend:2.0
 $ docker images # To check docker images in your system
 ```
 
-<p align="center"> <img src="" width="600" height="400"> </p>
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/1.PNG"> </p>
 
 Once, now we have pulled the Image, let's run the container out of it
 
@@ -38,7 +38,7 @@ Once, now we have pulled the Image, let's run the container out of it
 $ docker run -itd opstree/empms-frontend:2.0
 $ docker ps # To check running containers 
 ```
-<p align="center"> <img src="" width="600" height="400"> </p>
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/2.PNG"> </p>
 
 
 Now, let's check how to stop a running container
@@ -48,11 +48,15 @@ $ docker stop <container ID/Container Name>
 $ docker ps -a # To check all the containers of any state running, stopped or exited.
 ```
 
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/3.PNG"> </p>
+
 Let's start our container back which has been stopped 
 ```bash
 $ docker start <container ID/Container Name>
 $ docker ps
 ```
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/4.PNG"> </p>
+
 Till now we saw, the container is running in background/detached mode using ``-d`` option but what if we want directly to enter into the container and execute some commands or get some specific resources,
 
 ```bash
@@ -63,12 +67,14 @@ Also, if container running in background and still want to access it to perform 
 ```bash
 $ docker exec -it <container ID/container Name> bash
 ```
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/5.PNG"> </p>
+
 Now, what if we want to remove the running container completely, then
 ```bash
 $ docker stop <container ID/Container Name>
 $ docker rm <container ID/Container Name>
 ```
-
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/6.PNG"> </p>
 
 Till now, we saw how to get started with Docker like pulling image from docker registry, watching out images present in our system, running out containers using the image, stopping, starting and removing them at last. But we haven't seen the UI of our application up and running in front of us. And when we talk about the the application then definitely it would be having some database dependencies etc.
 
