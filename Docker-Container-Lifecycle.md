@@ -8,7 +8,7 @@ Containers are very fast and boot up quickly because they don't need the extra l
 
 ## Docker Container Lifecycle Management
 
-When you work with containers, there are different states that you will come across. The states are as follows:
+When you work with containers, there are different states that you will come across. The states are as follows, and we will discuss all this in this lab:
 1. Created: The container is only created but it has not yet started
 2. Running: The container is running with all its processes
 3. Paused: The process inside the container have been paused
@@ -18,14 +18,58 @@ When you work with containers, there are different states that you will come acr
 
 ## Let's Begin
 
-For starting any of microservice of an application we need the source code to build the application and when we are saying we will cover this by using Docker so we have already build are docker images of our application and have pushed them to public repository. To understand the basic concept of Docker Container life Cycle will just use the solely image of frontend of our application which will give you the kickstart to get started with Docker.
+For starting any of microservice of an application we need the source code to build the application and when we are saying we will cover this by using Docker so we have already build are docker images of our application and have them published to public repository. To understand the basic concept of Docker Container life Cycle will just use the solely image of frontend of our application which will give you the kickstart to get started with Docker.
 
 
+## Image Pull 
+
+To start with Docker or to play with containers we need an image first, lets pull the image of our application form the docker hub:
+
+```bash
+$ docker pull opstree/empms-frontend:2.0
+$ docker images # To check docker images in your system
+```
+
+<p align="center"> <img src="" width="600" height="400"> </p>
+
+Once, now we have pulled the Image, let's run the container out of it
+
+```bash
+$ docker run -itd opstree/empms-frontend:2.0
+$ docker ps # To check running containers 
+```
+<p align="center"> <img src="" width="600" height="400"> </p>
 
 
+Now, let's check how to stop a running container
+
+```bash
+$ docker stop <container ID/Container Name>
+$ docker ps -a # To check all the containers of any state running, stopped or exited.
+```
+
+Let's start our container back which has been stopped 
+```bash
+$ docker start <container ID/Container Name>
+$ docker ps
+```
+Till now we saw, the container is running in background/detached mode using ``-d`` option but what if we want directly to enter into the container and execute some commands or get some specific resources,
+
+```bash
+$ docker run -it opstree/empms-frontend:2.0
+```
+Also, if container running in background and still want to access it to perform some actions then
+
+```bash
+$ docker exec -it <container ID/container Name> bash
+```
+Now, what if we want to remove the running container completely, then
+```bash
+$ docker stop <container ID/Container Name>
+$ docker rm <container ID/Container Name>
+```
 
 
+Till now, we saw how to get started with Docker like pulling image from docker registry, watching out images present in our system, running out containers using the image, stopping, starting and removing them at last. But we haven't seen the UI of our application up and running in front of us. And when we talk about the the application then definitely it would be having some database dependencies etc.
 
-
-
-
+All this how to bring up the database dependencies in picture, from the checking the UI up and running on our local system would be covered in our upcoming Lab. 
