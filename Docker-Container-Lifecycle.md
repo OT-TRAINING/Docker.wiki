@@ -18,15 +18,15 @@ When you work with containers, there are different states that you will come acr
 
 ## Let's Begin
 
-For starting any of microservice of an application we need the source code to build the application and when we are saying we will cover this by using Docker so we have already build are docker images of our application and have them published to public repository. To understand the basic concept of Docker Container life Cycle will just use the solely image of frontend of our application which will give you the kickstart to get started with Docker.
+For starting any of microservice for an application we need a database which would connect to our application and when we are saying we will cover this by using Docker so we have already build are docker images of our database and have them published to public repository. To understand the basic concept of Docker Container life Cycle will just use the solely image of mysql database for our application which will give you the kickstart to get started with Docker.
 
 
 ## Image Pull 
 
-To start with Docker or to play with containers we need an image first, lets pull the image of our application form the docker hub:
+To start with Docker or to play with containers we need an image first, lets pull the image of our database form the docker hub:
 
 ```bash
-$ docker pull opstree/empms-frontend:2.0
+$ docker pull opstree/empms-db:1.0
 $ docker images # To check docker images in your system
 ```
 
@@ -35,7 +35,7 @@ $ docker images # To check docker images in your system
 Once, now we have pulled the Image, let's run the container out of it
 
 ```bash
-$ docker run -itd opstree/empms-frontend:2.0
+$ docker run -itd opstree/empms-db:1.0
 $ docker ps # To check running containers 
 ```
 <p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/2.PNG"> </p>
@@ -60,7 +60,7 @@ $ docker ps
 Till now we saw, the container is running in background/detached mode using ``-d`` option but what if we want directly to enter into the container and execute some commands or get some specific resources,
 
 ```bash
-$ docker run -it opstree/empms-frontend:2.0
+$ docker run -it opstree/empms-db:1.0
 ```
 Also, if container running in background and still want to access it to perform some actions then
 
@@ -76,6 +76,6 @@ $ docker rm <container ID/Container Name>
 ```
 <p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/6.PNG"> </p>
 
-Till now, we saw how to get started with Docker like pulling image from docker registry, watching out images present in our system, running out containers using the image, stopping, starting and removing them at last. But we haven't seen the UI of our application up and running in front of us. And when we talk about the the application then definitely it would be having some database dependencies etc.
+Till now, we saw how to get started with Docker like pulling image from docker registry, watching out images present in our system, running out containers using the image, stopping, starting and removing them at last. 
 
-All this how to bring up the database dependencies in picture, from the checking the UI up and running on our local system would be covered in our upcoming Lab. 
+We saw that each container starts from the image definition each time it starts. While containers can create, update, and delete files, those changes are lost when the container is removed and all changes are isolated to that container. With volumes, we can change all of this, how to make our data persistent and to bind the container port with our local system port would be covered in our upcoming Lab. 
