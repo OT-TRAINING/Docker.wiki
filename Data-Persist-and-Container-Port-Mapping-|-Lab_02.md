@@ -95,7 +95,8 @@ $  ls data/
 Output: test.txt
 ```
 <p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/2.5.PNG"> </p>
-Now, to give another container access to a container's volumes:
+
+Now, to give another container access to a container's volumes, we run another container name ``vol-mount1`` sourcing volume from previous cretaed container shown below:
 
 ```bash
 $ docker run -it --name vol-mount1 --volumes-from vol-mount opstree/empms-db:1.0 bash
@@ -103,7 +104,8 @@ $ ls data/
 Output: test.txt
 ```
 <p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/2.6.PNG"> </p>
-This works whether vol-mount is running or not. A volume will never be deleted as long as a container is linked to it.
+
+<p> This works whether vol-mount is running or not. A volume will never be deleted as long as a container is linked to it. </p>
 
 ---
 There is another major use case for volumes that can only be accomplished through the -v flag -- mounting a specific directory from the host into a container. For example:
