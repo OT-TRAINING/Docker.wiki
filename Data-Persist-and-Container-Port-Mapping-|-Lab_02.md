@@ -21,7 +21,7 @@ There are several ways to initialise volumes, with some subtle differences that 
 $ docker run -it --name doc-vol -v /data opstree/empms-db:1.0 bash
 $ ls /data
 ```
-
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/new2.1.PNG"> </p>
 <p> This will make the directory /data inside the container live outside the Union File System and directly accessible on the host. Any files that the image held inside the /data directory will be copied into the volume. We can find out where the volume lives on the host by using the docker inspect command on the host (open a new terminal and leave the previous container running if you're following along): </p>
 
 ```bash
@@ -46,8 +46,7 @@ $ touch /var/lib/docker/volumes/5b81e8d05339cdc59294b9a643a7ce01475038ab72a11a08
 ```
 Then switch back to our container and have a look:
 
-IMG
-
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/2.2.PNG"> </p>
 Changes are reflected immediately as the directory on the container is simply a mount of the directory on the host.
 
 ## OR 
@@ -59,7 +58,8 @@ $ docker volume create --name backup-volume
 $ docker volume list
 $ docker inspect volume backup-volume
 ```
-Image
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/2.3.PNG"> </p>
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/2.4.PNG"> </p>
 
 Which we can then attach to a container at run-time e.g:
 
@@ -94,6 +94,7 @@ $ docker exec -it vol-mount bash
 $  ls data/
 Output: test.txt
 ```
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/2.5.PNG"> </p>
 Now, to give another container access to a container's volumes:
 
 ```bash
@@ -101,6 +102,7 @@ $ docker run -it --name vol-mount1 --volumes-from vol-mount opstree/empms-db:1.0
 $ ls data/
 Output: test.txt
 ```
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/2.6.PNG"> </p>
 This works whether vol-mount is running or not. A volume will never be deleted as long as a container is linked to it.
 
 ---
