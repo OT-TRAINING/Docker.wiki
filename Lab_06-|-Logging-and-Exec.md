@@ -36,7 +36,7 @@ In order to execute commands on running containers, you have to execute “docke
 
 ``$ docker exec <options> <container> <command>``
 
-For example,
+We exec inside our db container :
 
 ``$ docker exec -it ee41 bash``
 
