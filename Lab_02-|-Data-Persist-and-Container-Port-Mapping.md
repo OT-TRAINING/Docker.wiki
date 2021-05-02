@@ -1,4 +1,4 @@
-# Data Persist and Container Port Mapping | Lab_02
+# Lab_02 |Data Persist and Container Port Mapping
 
 <p> Before starting and exploring the concept of Docker Volume, we will get through docker file system. Docker images are stored as series of read-only layers. When we start a container, Docker takes the read-only image and adds a read-write layer on top. If the running container modifies an existing file, the file is copied out of the underlying read-only layer and into the top-most read-write layer where the changes are applied. The version in the read-write layer hides the underlying file, but does not destroy it -- it still exists in the underlying layer. When a Docker container is deleted, relaunching the image will start a fresh container without any of the changes made in the previously running container -- those changes are lost. </p>
 
