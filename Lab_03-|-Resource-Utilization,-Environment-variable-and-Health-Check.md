@@ -19,14 +19,13 @@ The command should follow the syntax:
 ```sudo docker run -it --memory=”[memory_limit]” [docker_image]```
 The value of memory_limit should be a positive integer followed by the suffix b, k, m, or g (short for bytes, kilobytes, megabytes, or gigabytes).
 
-For example, to run an instance of an DB container and set the memory limit to .75 GB, the command is:
+We run an instance of an DB container and set the memory limit to .75 GB, the command is:
 
-```docker run -itd -m="0.75g" opstree/empms-db:1.0```
+```$ docker run -itd -m="0.75g" opstree/empms-db:1.0```
 <p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/3.1.PNG"> </p>
 
 **Alternatively, we can set a soft limit (--memory-reservation) which warns when the container reaches the end of its assigned memory but doesn’t stop any of its services.**
-
-For example, 
+ 
 
 ```$ docker run -itd -m="0.75g" --memory-reservation 500m opstree/empms-db:1.0```
 
@@ -36,7 +35,7 @@ To validate, use docker inspect command ```$ docker inspect <container_name/id>`
 
 <p> Just like RAM usage, Docker containers don’t have any default limitations for the host’s CPU. Giving containers unlimited CPU usage can lead to issues. There are several ways to define how much CPU resources from the host machine you want to assign to containers. </p>
 
-For example,
+We limit the CPU usage to half of 1
 
 ```$ docker run -itd --cpus=".5" opstree/empms-db:1.0```
 
@@ -49,10 +48,10 @@ To run a container with lesser CPU shares, run:
 
 ## Environment Variable
 
-We can override ENV entries in images when starting containers, by specifying your own values. When using the Docker commandline, this looks this way:
+We override ENV entries in images when starting containers, by specifying your own values. When using the Docker commandline, this looks this way:
 ```$ docker run -e "env_var_name=another_value" alpine env```
 
-For example,
+We override the sql root password using env variables flag :
 
 ```$ docker run -itd -e MYSQL_ROOT_PASSWORD="ethanhunt" opstree/empms-db:1.0```
 
