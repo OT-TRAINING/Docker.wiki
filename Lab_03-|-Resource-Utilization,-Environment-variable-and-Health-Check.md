@@ -22,6 +22,7 @@ The value of memory_limit should be a positive integer followed by the suffix b,
 For example, to run an instance of an DB container and set the memory limit to .75 GB, the command is:
 
 ```docker run -itd -m="0.75g" opstree/empms-db:1.0```
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/3.1.PNG"> </p>
 
 **Alternatively, we can set a soft limit (--memory-reservation) which warns when the container reaches the end of its assigned memory but doesn’t stop any of its services.**
 
@@ -39,6 +40,8 @@ For example,
 
 ```$ docker run -itd --cpus=".5" opstree/empms-db:1.0```
 
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/3.2.PNG"> </p>
+
 You can also use the ``--cpu-shares`` option to give the container a greater or lesser proportion of CPU cycles. **By default, this is set to 1024.**
 To run a container with lesser CPU shares, run:
 
@@ -52,6 +55,8 @@ We can override ENV entries in images when starting containers, by specifying yo
 For example,
 
 ```$ docker run -itd -e MYSQL_ROOT_PASSWORD="ethanhunt" opstree/empms-db:1.0```
+
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/3.3.PNG"> </p>
 
 To validate, exec inside the container and print out the value of the root password using : ```$ echo MYSQL_ROOT_PASSWORD```
 
