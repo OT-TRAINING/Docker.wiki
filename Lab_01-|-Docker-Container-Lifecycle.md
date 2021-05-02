@@ -1,5 +1,3 @@
-# Welcome to the Docker Lifecycle wiki!
-
 # Docker Container Lifecycle 
 
 Containers are very fast and boot up quickly because they don't need the extra load of a hypervisor in comparison to the virtual machines because they run directly within the host machine's kernel. Now first let's understand the Docker Container Lifecycle.
