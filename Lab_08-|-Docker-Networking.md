@@ -65,9 +65,14 @@ Once the webserver is up, we can validate the attendance functionality from the 
 The application UI will look like this:-
 
 
+<div align="center">
+  <img src="https://github.com/opstree/OT-Microservices-Training/raw/master/static/frontend.png">
+</div>
 
- 
+## Bonus Lab
 
+So in the above steps, we enabled the attendance functionality of the application, but other functionalities are still not active because we haven't deployed the other microservice/components.
 
+For deploying the other microservice first thing we need to deploy is elasticsearch as database.
 
 
