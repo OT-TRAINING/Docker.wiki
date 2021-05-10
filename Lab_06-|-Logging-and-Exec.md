@@ -7,9 +7,10 @@ With the ``docker logs`` command you can list the logs for a particular containe
 ## Let's Begin
 
 First of all, to list all running containers, use the ``docker ps`` command.
+```bash
 CONTAINER ID        IMAGE                  COMMAND                  CREATED             STATUS              PORTS               NAMES
 ee41e9e8440f        opstree/empms-db:1.0   "docker-entrypoint.s…"   2 hours ago         Up 2 hours          3306/tcp            hopeful_hopper
-
+```
 Then, with the ``docker logs <cont_id/name`` command you can list the logs for a particular container.
 
 ``$ docker logs ee41``
