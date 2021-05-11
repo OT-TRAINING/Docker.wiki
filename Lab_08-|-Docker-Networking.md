@@ -27,7 +27,7 @@ Creating our very own bridge network :
 
 Now, will bring our DB up of mysql using multiple concepts which we have performed before like exposing ports, environment variable and including the network concept which will help our container to run on user created network.
 
-``$ docker run -itd --name empms-db -p 3306:3306 -e MYSQL_DATABASE=""attendancedb" --net ot-micro opstree/empms-db:1.0``
+``$ docker run -itd --name empms-db -p 3306:3306 -e MYSQL_DATABASE="attendancedb" --net ot-micro opstree/empms-db:1.0``
 
 #### Attendance Setup
 
