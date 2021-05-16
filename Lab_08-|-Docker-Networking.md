@@ -9,11 +9,17 @@ To manage network operations, like creating a new network, connecting a containe
 
 ``$ docker network``
 
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/8.1.PNG"> </p>
+
+
 Types of docker network drivers : 
 
 To list all your networks, run:
 
 ``$ docker network ls``
+
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/8.2.PNG"> </p>
+
 
 **Here, will bring up our microservice application in total using networking concept and host it on our local system:** 
 
@@ -24,6 +30,9 @@ Let’s have some short introduction on all of them:
 Creating our very own bridge network : 
 
 ``$ docker network create ot-micro -d bridge``
+
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/8.3.PNG"> </p>
+
 
 Now, will bring our DB up of mysql using multiple concepts which we have performed before like exposing ports, environment variable and including the network concept which will help our container to run on user created network.
 
