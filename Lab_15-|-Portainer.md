@@ -41,10 +41,16 @@ sudo docker run -itd --name=portainer \
 portainer/portainer
 ```
 
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/15.1.PNG"> </p>
+
+
 * ``sudo docker create --name=portainer \`` - Creates a new docker container with the name "portainer"
 * ``--restart=always \`` - Starts the Portainer container automatically during boot.  If you don't want the container to be started automatically, you can skip this command.
 * ``-v /home/docker/portainer/data:/data \`` - Specifies the location of the portainer config files. In this case, the config folder is located in /home/docker/portainer/ directory.
 * ``-v /var/run/docker.sock:/var/run/docker.sock \`` - Specifies the location of the Docker connection. In this case, the config folder is located in /var/run/docker.sock.
 * ``-e PGID=1001 -e PUID=1001 \`` - Specifies the user id in order to minimize permission issues that can arise between the host OS (Ubuntu) and the container.
 * ``-p 9000:9000 \`` - Specifies the ports used by portainer . In this case, the port is 9000:9000.
+
+<p> <img src="https://github.com/OT-TRAINING/Docker/blob/main/Images/15.2.PNG"> </p>
+
 
