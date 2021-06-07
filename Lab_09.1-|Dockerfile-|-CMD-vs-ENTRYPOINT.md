@@ -1,4 +1,4 @@
-# Docker CMD
+# Lab_09.1 | Dockerfile | CMD vs ENTRYPOINT
 
 When creating a Dockerfile with CMD instruction specifies the default program that will execute once the container runs. A quick point to CMD commands will only be utilized when command-line arguments are missing.
 
