@@ -1,4 +1,4 @@
-# Docker Private Registry
+# Lab_11 | Docker Private Registry
 
 As learned previously, Docker Registry is a storage and distribution system for named Docker images and there are two types of registries i.e. Public and Private. We have already learned about the Public registry in our previous lab. Now let's understand what is the Private registry.
 
