@@ -1,3 +1,5 @@
+# Lab_09.2 | Docker image optimization
+
 # Best practices for writing Dockerfiles
 
 By optimization of Docker images, we mean two general strategies:
