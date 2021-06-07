@@ -1,4 +1,4 @@
-# Docker Container Security 
+# Lab_05 | Docker Container Security 
 
 Docker is the most popular containerization technology. Upon proper use, it can increase the level of security (in comparison to running applications directly on the host). On the other hand, some misconfigurations can lead to downgrade the level of security or even introduce new vulnerabilities.
 
