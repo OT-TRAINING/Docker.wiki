@@ -1,4 +1,4 @@
-# Docker Compose
+# Lab_12 | Docker Compose
 
 Compose is a tool for defining and running multi-container Docker applications. With compose, you use a YAML file to configure your application's services. Then, with a single command, you can create, start and stop all the services from your configuration. 
 
