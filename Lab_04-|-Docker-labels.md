@@ -6,13 +6,13 @@ Labels are metadata, meaning they don’t affect the functionality or configurat
 
 # Labeling Containers
 
-Now I’ll show how to use different labels for specific containers. I’ll create three containers from our image with different labels: one with the type=primary label, and two with type=secondary label:
+Now We’ll show how to use different labels for specific containers. We’ll create three containers from our image with different labels: one with the type=primary label, and two with type=secondary label:
 
                                `docker run -it --label <key=value> -d <imagename>`
 
 ![](https://github.com/00rahulguptadevops/Test-Lab/blob/57c701c4ec561abf476a739617be9c7a272a3cc1/image/labels.png)
 
-I can now inspect the labels on these containers in the same way as with image labels:
+We can now inspect the labels on these containers in the same way as with image labels:
 
                               `docker inspect --format='{{.Config.Labels.type}}' <container ID>`
 
@@ -23,7 +23,7 @@ I can now inspect the labels on these containers in the same way as with image l
 ## Docker container labels filters
 
 
-Inspecting the labels is not the only thing I can do with them — I can also use labels for filtering. For example, I can list all containers with secondary label like this:
+Inspecting the labels is not the only thing We can do with them — We can also use labels for filtering. For example, We can list all containers with secondary label like this:
 
                                    `docker ps --all --filter label=<key>=<value>`
 
