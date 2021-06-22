@@ -20,7 +20,7 @@ We can now inspect the labels on these containers in the same way as with image 
 ![](https://github.com/00rahulguptadevops/Test-Lab/blob/8e96e86d102ab9c7ab766a7f7a9afa8127782ad6/image/inspectlabels.png)
 
 
-## Docker container labels filters
+## filters
 
 
 Inspecting the labels is not the only thing We can do with them — We can also use labels for filtering. For example, We can list all containers with secondary label like this:
